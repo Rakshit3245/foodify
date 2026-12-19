@@ -1,0 +1,37 @@
+.help-assistant { position: fixed; z-index: 1300; right: 24px; bottom: 24px; color: #f7f4ee; font-family: inherit; }
+.help-launcher { display: flex; align-items: center; gap: 10px; min-height: 54px; padding: 9px 20px 9px 12px; border: 1px solid #ffd080; border-radius: 999px; color: #21170b; background: #ffb347; box-shadow: 0 8px 28px #0008; font-weight: 700; cursor: pointer; }
+.help-launcher:hover { background: #ffc36d; transform: translateY(-1px); }
+.help-launcher-icon { display: grid; width: 32px; height: 32px; place-items: center; border-radius: 50%; color: #ffbf5f; background: #21170b; font-size: 21px; line-height: 1; }
+.help-panel { position: absolute; right: 0; bottom: 68px; display: flex; flex-direction: column; width: min(380px, calc(100vw - 32px)); height: min(560px, calc(100dvh - 120px)); min-height: 0; overflow: hidden; border: 1px solid #65543c; border-radius: 20px; background: #1c1e21; box-shadow: 0 18px 60px #000b; }
+.help-header { display: flex; align-items: flex-start; justify-content: space-between; padding: 18px 18px 15px; background: linear-gradient(115deg, #352a1c, #24211c); border-bottom: 1px solid #473c2d; }
+.help-header > div { position: relative; padding-left: 17px; }
+.help-header h2 { margin: 0; color: #ffbd5e; font-size: 17px; }
+.help-header p { margin: 3px 0 0; color: #cbc3b7; font-size: 12px; }
+.help-online-dot { position: absolute; top: 7px; left: 0; width: 9px; height: 9px; border-radius: 50%; background: #79d39c; box-shadow: 0 0 0 3px #79d39c24; }
+.help-close { border: 0; padding: 0 3px; color: #ded7cb; background: transparent; font-size: 27px; line-height: 1; cursor: pointer; }
+.help-messages { min-height: 0; display: flex; flex: 1; flex-direction: column; gap: 11px; overflow-y: auto; padding: 16px; overscroll-behavior: contain; }
+.help-message { width: fit-content; max-width: 92%; padding: 10px 12px; border: 1px solid #393b3d; border-radius: 14px 14px 14px 4px; background: #292c2f; }
+.help-message p { margin: 0; color: #f2f0ed; font-size: 13px; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; }
+.help-message-user { align-self: flex-end; border-color: #815a27; border-radius: 14px 14px 4px 14px; background: #4a351d; }
+.help-message a { display: inline-block; margin-top: 8px; color: #ffbf65; font-size: 12px; font-weight: 700; text-decoration: none; }
+.help-message a:hover { text-decoration: underline; }
+.help-loading { margin: 0; color: #cac4bb; font-size: 12px; }
+.help-quick-questions { display: flex; flex-wrap: wrap; gap: 7px; padding: 0 14px 12px; }
+.help-quick-questions button { border: 1px solid #715735; border-radius: 999px; padding: 7px 10px; color: #f4d6aa; background: #29251f; font-size: 11px; cursor: pointer; }
+.help-quick-questions button:hover { border-color: #ffb347; background: #393023; }
+.help-input-row { display: flex; gap: 8px; padding: 12px; border-top: 1px solid #37393b; background: #202225; }
+.help-input-row input { flex: 1; width: 0; min-width: 0; min-height: 42px; border: 1px solid #55504a; border-radius: 10px; padding: 9px 11px; color: #fff; background: #17191b; font-size: 13px; }
+.help-input-row input::placeholder { color: #a9a39a; }
+.help-input-row > button { width: 44px; border: 0; border-radius: 10px; color: #21170b; background: #ffb347; font-size: 18px; cursor: pointer; }
+.help-input-row > button:disabled { cursor: not-allowed; opacity: .5; }
+.help-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 520px) {
+  .help-assistant { right: 14px; bottom: 14px; }
+  .help-launcher { min-height: 50px; padding-right: 17px; }
+  .help-panel { position: fixed; right: 10px; bottom: 74px; width: calc(100vw - 20px); height: min(590px, calc(100dvh - 100px)); min-height: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .help-launcher:hover { transform: none; } }
+
+.help-header, .help-input-row, .help-quick-questions { flex-shrink: 0; }
+.help-launcher:focus-visible, .help-close:focus-visible, .help-input-row button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+

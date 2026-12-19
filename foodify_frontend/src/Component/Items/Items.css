@@ -1,0 +1,136 @@
+.Item_back{
+    background-image: url(../../../public/Img/hero.jpg);
+}
+.Items h1{
+    font-weight: 500;
+    color:orange;
+}
+
+.Items h3{
+    text-align: center;
+    color: white;
+}
+.Items_list{
+    display: flex;
+    flex-wrap: wrap;  
+    justify-content: center;
+    gap: 20px;
+    padding-bottom: 20px;
+    padding: 20px 20px;
+
+}
+.Item_card{
+    width: min(480px, 100%);
+    min-height: 270px;
+    height: auto;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    border: 2px groove rgba(255, 255, 255, 0.084);
+    border-radius: 40px;
+    background-color: rgba(0, 0, 0, 0.74);
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.Item_card .Item_img{
+    flex: 0 0 42%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Item_card img{
+    width: 100%;
+    max-width: 220px;
+    height: 220px;
+    border-radius: 40px;
+    object-fit: cover;
+}
+.Item_detail{
+    min-width: 0;
+    flex: 1;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 16px;
+}
+.Item_card h2{
+    color: orange;
+    text-align: start !important;
+    margin: 0;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+}
+
+.Item_detail p{
+    color: white;
+    margin: 0;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+.Item_detail .item-description {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+    min-height: 3.9em;
+}
+
+.Item_detail .item-price {
+    flex: 0 0 auto;
+    font-weight: 600;
+}
+
+.Item_detail button{
+    padding: 5px 40px;
+    margin-top: auto;
+    border-radius: 20px;
+    font-size: 20px;
+    color: white;
+    background: rgb(215, 154, 1);
+    background: radial-gradient(circle, rgb(104, 78, 14) 0%, rgb(199, 129, 0) 100%, rgb(197, 142, 13) 100%);
+    border: orange; 
+    align-self: flex-start;
+    width: 150px;
+    cursor: pointer;
+}
+
+@media only screen and (max-width: 560px) {
+    .Items_list {
+        padding: 12px 8px 20px;
+    }
+
+    .Item_card {
+        width: 100%;
+        min-height: 0;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .Item_card .Item_img {
+        flex-basis: auto;
+    }
+
+    .Item_card img {
+        width: 100%;
+        height: 180px;
+        max-width: none;
+    }
+
+    .Item_detail {
+        padding: 14px;
+    }
+
+    .Item_detail button {
+        align-self: center;
+        margin-top: 6px;
+    }
+}
