@@ -1,0 +1,37 @@
+﻿.Order_back { min-height: 70vh; padding: 48px max(20px, calc((100% - 1120px) / 2)); background: #111315; color: #f5f5f5; }
+.order_heading { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 36px; }
+.order_heading h1 { font-size: clamp(28px, 4vw, 40px); margin: 6px 0 10px; color: #ffb347; }
+.order_heading p { color: #b9bcc2; margin: 0; }
+.order_heading .order_eyebrow { color: #ffb347; font-size: 12px; letter-spacing: 2px; font-weight: 600; }
+.order_browse { display: inline-block; background: #ffb347; color: #181818; border-radius: 10px; padding: 12px 20px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.order_browse:hover { background: #ffc773; color: #181818; }
+.Order_back section { margin-top: 30px; }
+.Order_back section h2 { display: flex; align-items: center; gap: 12px; font-size: 22px; margin-bottom: 18px; }
+.order_count { background: #303033; color: #ffb347; border-radius: 50px; padding: 4px 10px; font-size: 14px; }
+.orderitem_container { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.orderitem_box { background: #202226; border: 1px solid #36383c; border-radius: 16px; padding: 20px; display: flex; align-items: center; gap: 20px; }
+.order_image_wrap { width: 112px; height: 112px; flex: 0 0 112px; overflow: hidden; border-radius: 12px; background: #303033; }
+.order_image_wrap img { width: 100%; height: 100%; object-fit: cover; }
+.order_details { min-width: 0; flex: 1; overflow-wrap: anywhere; }
+.order_details h3 { font-size: 19px; margin: 0 0 8px; color: #fff; }
+.order_details p { margin: 8px 0 0; }
+.order_food_name { color: #dedee2; }
+.order_date { font-size: 12px; color: #b9bcc2; }
+.order_status { display: inline-block; padding: 4px 10px; border-radius: 50px; font-size: 12px; background: #36383c; }
+.Order_back .status_pending { color: #ffcf76; background: #44371f; }
+.Order_back .status_confirmed, .Order_back .status_preparing, .Order_back .status_out-for-delivery { color: #b9d5ff; background: #26374e; }
+.Order_back .status_delivered { color: #9be4b1; background: #203b2c; }
+.Order_back .status_cancelled { color: #ffb3b3; background: #44292b; }
+.order_cancel { margin-top: 12px; border: 1px solid #ff9999; border-radius: 8px; padding: 8px 12px; color: #ffd0d0; background: transparent; cursor: pointer; }
+.order_cancel:disabled { cursor: wait; opacity: .65; }
+.order_support_button, .order_support_form button { margin: 12px 8px 0 0; border: 1px solid #777; border-radius: 8px; padding: 8px 12px; color: #f5f5f5; background: transparent; cursor: pointer; }
+.order_support_form { display: grid; gap: 8px; margin-top: 12px; }
+.order_support_form label { color: #f5f5f5; }
+.order_support_form textarea { min-height: 84px; resize: vertical; padding: 10px; border: 1px solid #555; border-radius: 8px; background: #17191c; color: #fff; }
+.order_support_feedback { color: #9be4b1; }
+.order_empty { grid-column: 1 / -1; padding: 32px 20px; text-align: center; background: #202226; border: 1px dashed #45474c; border-radius: 16px; color: #b9bcc2; }
+.order_empty h2, .order_empty h3 { color: #f5f5f5; font-size: 20px; }
+.order_error { padding: 16px; border-radius: 10px; background: #44292b; color: #ffd0d0; }
+.order_error button { background: transparent; border: 1px solid currentColor; border-radius: 6px; color: inherit; padding: 4px 10px; }
+@media (max-width: 800px) { .orderitem_container { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .Order_back { padding: 28px 16px; } .order_heading { align-items: flex-start; flex-direction: column; } .orderitem_box { padding: 16px; gap: 14px; } .order_image_wrap { width: 80px; height: 90px; flex-basis: 80px; } }

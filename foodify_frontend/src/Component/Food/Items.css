@@ -1,0 +1,2 @@
+/* Both catalog routes share one responsive card stylesheet. */
+@import '../Items/Items.css';

@@ -1,0 +1,115 @@
+.payment_back{
+    background-image: url(../../../public/Img/hero.jpg);
+    color: orange;
+    color: white;
+    padding: 38px;
+    display: flex;
+    justify-content: center;
+    justify-content: center;
+    flex-direction: column; 
+    gap: 20px;
+}
+
+.payment_back .payment_container{
+    background-color: rgba(0, 0, 0, 0.618);
+    width: 40%;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.payment_container .payment_method{
+    box-shadow: 0px 0px 0px 1px #6d6d6d;
+    font-size: 3em;
+    width: 30px;
+    height: 30px;
+    margin-right: 7px;
+    border: 4px solid #fff;
+    background-clip: border-box;
+    border-radius: 50%;
+    appearance: none;
+    transition: background-color 0.3s, box-shadow 0.3s;
+    margin: auto 0;
+}
+
+.payment_container .payment_method:checked {
+  box-shadow: 0px 0px 0px 4px orange;
+  background-color: orange;
+}
+
+.payment_back label{
+    color: orange;
+    margin: auto 0px;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.payment_container img{
+    width: 150px;
+    width: 150px;
+    margin: 0;
+    border-radius: 50%;
+}
+
+.payment_summary {
+    background-color: rgba(0, 0, 0, 0.72);
+    width: min(500px, 90%);
+    margin: 0 auto;
+    padding: 18px 24px;
+    border-radius: 16px;
+}
+
+.payment_summary h2,
+.payment_summary p {
+    margin: 8px 0;
+}
+
+.payment_summary p {
+    display: flex;
+    justify-content: space-between;
+}
+
+.payment_summary .payment_total {
+    border-top: 1px solid rgba(255, 255, 255, 0.35);
+    padding-top: 12px;
+    font-size: 1.2rem;
+}
+
+.payment_back > button {
+    width: min(260px, 90%);
+    margin: 8px auto 0;
+    padding: 12px 24px;
+    border: 0;
+    border-radius: 24px;
+    color: white;
+    background: linear-gradient(135deg, #684e0e, #c78100);
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.payment_back > button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+@media only screen and (max-width: 1300px) {
+    .payment_back .payment_container{
+        width: 600px;
+        justify-content: space-between;
+    }
+}
+
+@media only screen and (max-width: 661px) {
+    .payment_back .payment_container{
+        width: 90%;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+    .payment_back .payment_container .payment_method , .payment_back .payment_container img{
+        margin: 0 auto;
+    }
+}
+

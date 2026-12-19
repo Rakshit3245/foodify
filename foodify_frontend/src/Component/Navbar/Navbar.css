@@ -1,0 +1,52 @@
+.navbar{
+    background-color: #0d0e10;
+}
+
+/* .navbar {
+    position: fixed;
+    z-index: 1000;
+    width: 100%;
+} */
+
+.navbar ul li a{
+    color: white !important;
+    transition: all 0.5s;
+    font-size: 20px !important;
+}
+
+.navbar ul li a:hover{
+    color: orange !important;
+    border-bottom: 2px solid orange;
+}
+
+.navbar ul li a:active{
+    color: blue;
+    border-bottom: 2px solid blue;
+}
+.navbar-toggler-icon{
+    color: orange;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+}
+
+.navbar .container, .navbar .container-fluid, .navbar .container-lg,
+ .navbar .container-md, .navbar .container-sm, .navbar .container-xl {
+    background-color: #0d0e10;
+}
+
+.navbar .active a{
+    color: orange !important;
+}
+.navbar-nav .dropdown-menu {
+    background-color: #0d0e10;
+}
+.NavItem{
+    font-size: 20px;
+    color: white;
+}
+
+.NavItem:hover{
+    color: orange !important;
+}
+
